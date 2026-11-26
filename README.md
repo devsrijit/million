@@ -6,7 +6,7 @@ A spreadsheet engine for the browser, written from scratch. It holds a million r
 
 Change one cell, and only the cells that depend on it recalculate. A small edit takes microseconds. An edit that touches 3 million cells runs in slices on a worker, and the grid keeps scrolling while it works.
 
-**Try it: [millionrows.vercel.app](https://millionrows.vercel.app)**. The cursor on the landing page is a script that drives the real engine. Click the sheet to take it over, or open [the full app](https://millionrows.vercel.app/sheet).
+**Try it: [million.srijit.me](https://million.srijit.me)**. The cursor on the landing page is a script that drives the real engine. Click the sheet to take it over, or open [the full app](https://million.srijit.me/sheet).
 
 ![A million rows. Every formula live. The demo ledger in a Mac window: orders with Units, Price, Revenue, Tax, Total and a Running total, next to a summary panel with the tax rate, the grand total and a total for each region.](docs/media/social.png)
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://millionrows.vercel.app"),
+  metadataBase: new URL("https://million.srijit.me"),
   title: "Million · a spreadsheet engine for the browser",
   description: "A million rows, every formula live. A spreadsheet engine written from scratch: a small edit recalculates in microseconds, and nothing leaves your machine.",
   openGraph: { siteName: "Million", type: "website" },
